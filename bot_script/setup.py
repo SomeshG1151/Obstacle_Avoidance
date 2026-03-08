@@ -21,6 +21,7 @@ setup(
     entry_points={
         'console_scripts': [
             'edge_detection = bot_script.edge_detection:main',
+            'obstacle_avoidance = bot_script.obstacle_avoidance:main',
         ],
     },
 )
